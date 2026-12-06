@@ -10,7 +10,7 @@
 <a href="https://github.com/Abdullah-0101/lahja"><img src="assets/card-lahja.svg" width="100%" alt="Lahja (لهجة): a real-time voice receptionist that books dental appointments in Saudi Arabic."></a>
 
 <details>
-<summary><b>▶ Press to talk</b> &nbsp;·&nbsp; a sample call with Lahja</summary>
+<summary><b>Press to talk</b> &nbsp;·&nbsp; a sample call with Lahja</summary>
 <br>
 
 | | Said | Means |
@@ -29,7 +29,7 @@
 <a href="https://github.com/Abdullah-0101/Mirsad"><img src="assets/card-mirsad.svg" width="100%" alt="Mirsad (مرصاد): a multi-agent code auditor that writes the fix, proves it in a sandbox and waits for approval."></a>
 
 <details>
-<summary><b>▶ Watch Mirsad fix a bug</b></summary>
+<summary><b>Watch Mirsad fix a bug</b> &nbsp;·&nbsp; a run from its own demo</summary>
 <br>
 
 ```text
@@ -55,7 +55,5 @@ gate      waiting for your approval before touching the code
 <p align="right"><sub>Try NeuralNotes live at <a href="https://neural-notes-eight.vercel.app">neural-notes-eight.vercel.app</a></sub></p>
 
 <img src="assets/toolbelt.svg" width="100%" alt="Toolbelt: Python, JavaScript, Claude, OpenAI, Gemini, Ollama, LangGraph, LangChain, FastAPI, WebSockets, Azure Speech, Docker, GitHub Actions, pytest and more.">
-
-<br><br>
 
 <img src="assets/footer.svg" width="100%" alt="Thanks for stopping by. شكراً لزيارتك">
