@@ -5,6 +5,10 @@
   a code auditor that proves its own fixes, and the evaluations that keep them both honest.
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/abdullahnalsalem"><img src="assets/contact.svg" width="300" alt="Let's connect on LinkedIn"></a>
+</p>
+
 <br>
 
 <a href="https://github.com/Abdullah-0101/lahja"><img src="assets/card-lahja.svg" width="100%" alt="Lahja (لهجة): a real-time voice receptionist that books dental appointments in Saudi Arabic."></a>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="64" viewBox="0 0 440 64" role="img" aria-label="Let's connect on LinkedIn">
+<title>Let's connect on LinkedIn</title>
+<style>.sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}.mono{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}.arrow{animation:nudge 1.8s ease-in-out infinite}@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="438" height="62" rx="31" fill="#0d1c17" stroke="#d9a75f" stroke-width="2"/>
+<rect x="14" y="14" width="36" height="36" rx="9" fill="#d9a75f"/>
+<text class="sans" x="32" y="40" font-size="21" font-weight="700" fill="#0d1c17" text-anchor="middle">in</text>
+<text class="mono" x="66" y="39" font-size="19" fill="#f3ead8">Let's connect on LinkedIn</text>
+<text class="mono arrow" x="412" y="39" font-size="20" fill="#d9a75f" text-anchor="end">→</text>
+</svg>
