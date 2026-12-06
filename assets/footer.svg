@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-label="Thanks for stopping by. شكراً لزيارتك">
+<title>Thanks for stopping by. شكراً لزيارتك</title>
+<style>.sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}.ar{font-family:'Segoe UI','Geeza Pro','Noto Sans Arabic',Tahoma,Arial,sans-serif}.mono{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="1198" height="128" rx="20" fill="#0d1c17" stroke="#24453a" stroke-width="2"/>
+<g fill="#d9a75f"><rect x="436" y="53" width="5" height="26" rx="2.5"/><rect x="759" y="53" width="5" height="26" rx="2.5"/><rect x="424" y="57" width="5" height="18" rx="2.5"/><rect x="771" y="57" width="5" height="18" rx="2.5"/><rect x="412" y="60" width="5" height="12" rx="2.5"/><rect x="783" y="60" width="5" height="12" rx="2.5"/><rect x="400" y="62" width="5" height="8" rx="2.5"/><rect x="795" y="62" width="5" height="8" rx="2.5"/><rect x="388" y="63.5" width="5" height="5" rx="2.5"/><rect x="807" y="63.5" width="5" height="5" rx="2.5"/><rect x="376" y="64.5" width="5" height="3" rx="2.5"/><rect x="819" y="64.5" width="5" height="3" rx="2.5"/></g>
+<path d="M40 66H364M836 66H1160" stroke="#24453a" stroke-width="2"/>
+<text class="mono" x="600" y="60" font-size="18" fill="#f3ead8" text-anchor="middle">thanks for stopping by</text>
+<text class="ar" x="600" y="94" font-size="22" fill="#d9a75f" text-anchor="middle">شكراً لزيارتك</text>
+</svg>

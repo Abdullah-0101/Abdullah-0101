@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Abdullah Alsalem (عبدالله السالم). I build AI agents that listen, speak and fix code.">
+<title>Abdullah Alsalem (عبدالله السالم). I build AI agents that listen, speak and fix code.</title>
+<style>.sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}.ar{font-family:'Segoe UI','Geeza Pro','Noto Sans Arabic',Tahoma,Arial,sans-serif}.mono{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}.bar{fill:#d9a75f;transform-box:fill-box;transform-origin:center;animation:talk 1s ease-in-out infinite}@keyframes talk{0%,100%{transform:scaleY(.22)}50%{transform:scaleY(1)}}.dot{animation:pulse 1.6s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.2}}.c1{animation:c1 10s infinite}.c2{opacity:0;animation:c2 10s infinite}@keyframes c1{0%,44%{opacity:1}50%,94%{opacity:0}100%{opacity:1}}@keyframes c2{0%,44%{opacity:0}50%,94%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1612"/><stop offset="1" stop-color="#10291f"/></linearGradient>
+  <pattern id="star" width="80" height="80" patternUnits="userSpaceOnUse">
+    <g fill="none" stroke="#d9a75f" stroke-width="1.2"><rect x="26" y="26" width="28" height="28"/><rect x="26" y="26" width="28" height="28" transform="rotate(45 40 40)"/></g>
+  </pattern>
+  <linearGradient id="fade" x1="0" x2="1"><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+  <mask id="m"><rect width="1200" height="400" fill="url(#fade)"/></mask>
+  <clipPath id="clip"><rect width="1200" height="400" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <rect width="1200" height="400" fill="url(#star)" opacity=".1" mask="url(#m)"/>
+</g>
+<rect x="1" y="1" width="1198" height="398" rx="24" fill="none" stroke="#24453a" stroke-width="2"/>
+
+<circle class="dot" cx="86" cy="84" r="6" fill="#e0604a"/>
+<text class="mono" x="102" y="89" font-size="15" letter-spacing="3" fill="#d9a75f">ON AIR</text>
+
+<text class="sans" x="80" y="168" font-size="62" font-weight="700" fill="#f3ead8">Abdullah Alsalem</text>
+<text class="ar" x="80" y="222" font-size="34" fill="#d9a75f">عبدالله السالم</text>
+
+<text class="mono c1" x="80" y="290" font-size="21" fill="#b9cbc3">I build AI agents that listen, speak and fix code.</text>
+<text class="ar c2" x="80" y="290" font-size="24" fill="#b9cbc3">أبني وكلاء ذكاء اصطناعي يسمعون ويتكلمون ويصلحون الكود</text>
+
+<text class="mono" x="80" y="345" font-size="17" letter-spacing="1" fill="#6f8c80">voice agents · multi-agent systems · evals</text>
+
+<path d="M810 70H1080A40 40 0 0 1 1120 110V250A40 40 0 0 1 1080 290H880L812 338L830 290H810A40 40 0 0 1 770 250V110A40 40 0 0 1 810 70Z" fill="#0e241c" stroke="#d9a75f" stroke-width="3" stroke-linejoin="round"/>
+<rect class="bar" x="815.0" y="169" width="8" height="22" rx="4" style="animation-duration:0.85s;animation-delay:0.00s"/><rect class="bar" x="829.0" y="161" width="8" height="38" rx="4" style="animation-duration:1.11s;animation-delay:-0.99s"/><rect class="bar" x="843.0" y="150" width="8" height="60" rx="4" style="animation-duration:1.37s;animation-delay:-0.77s"/><rect class="bar" x="857.0" y="138" width="8" height="84" rx="4" style="animation-duration:0.98s;animation-delay:-0.55s"/><rect class="bar" x="871.0" y="153" width="8" height="54" rx="4" style="animation-duration:1.24s;animation-delay:-0.33s"/><rect class="bar" x="885.0" y="130" width="8" height="100" rx="4" style="animation-duration:0.85s;animation-delay:-0.11s"/><rect class="bar" x="899.0" y="121" width="8" height="118" rx="4" style="animation-duration:1.11s;animation-delay:-1.10s"/><rect class="bar" x="913.0" y="145" width="8" height="70" rx="4" style="animation-duration:1.37s;animation-delay:-0.88s"/><rect class="bar" x="927.0" y="133" width="8" height="94" rx="4" style="animation-duration:0.98s;animation-delay:-0.66s"/><rect class="bar" x="941.0" y="125" width="8" height="110" rx="4" style="animation-duration:1.24s;animation-delay:-0.44s"/><rect class="bar" x="955.0" y="133" width="8" height="94" rx="4" style="animation-duration:0.85s;animation-delay:-0.22s"/><rect class="bar" x="969.0" y="145" width="8" height="70" rx="4" style="animation-duration:1.11s;animation-delay:0.00s"/><rect class="bar" x="983.0" y="121" width="8" height="118" rx="4" style="animation-duration:1.37s;animation-delay:-0.99s"/><rect class="bar" x="997.0" y="130" width="8" height="100" rx="4" style="animation-duration:0.98s;animation-delay:-0.77s"/><rect class="bar" x="1011.0" y="153" width="8" height="54" rx="4" style="animation-duration:1.24s;animation-delay:-0.55s"/><rect class="bar" x="1025.0" y="138" width="8" height="84" rx="4" style="animation-duration:0.85s;animation-delay:-0.33s"/><rect class="bar" x="1039.0" y="150" width="8" height="60" rx="4" style="animation-duration:1.11s;animation-delay:-0.11s"/><rect class="bar" x="1053.0" y="161" width="8" height="38" rx="4" style="animation-duration:1.37s;animation-delay:-1.10s"/><rect class="bar" x="1067.0" y="169" width="8" height="22" rx="4" style="animation-duration:0.98s;animation-delay:-0.88s"/>
+</svg>

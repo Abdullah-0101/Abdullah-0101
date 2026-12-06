@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-label="Mirsad (مرصاد): a multi-agent code auditor that writes the fix, proves it in a sandbox and waits for approval.">
+<title>Mirsad (مرصاد): a multi-agent code auditor that writes the fix, proves it in a sandbox and waits for approval.</title>
+<style>.sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}.ar{font-family:'Segoe UI','Geeza Pro','Noto Sans Arabic',Tahoma,Arial,sans-serif}.mono{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}.sweep{transform-origin:100px 105px;animation:spin 3s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.blip{animation:blip 3s ease-out infinite}@keyframes blip{0%,5%{opacity:0}12%{opacity:1}60%,100%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="1198" height="208" rx="20" fill="#0d1c17" stroke="#24453a" stroke-width="2"/>
+<rect x="40" y="45" width="120" height="120" rx="28" fill="#123528"/>
+<g fill="none" stroke="#d9a75f">
+<circle cx="100" cy="105" r="44" stroke-opacity=".35" stroke-width="2"/>
+<circle cx="100" cy="105" r="29" stroke-opacity=".5" stroke-width="2"/>
+<circle cx="100" cy="105" r="14" stroke-opacity=".7" stroke-width="2"/>
+<path d="M100 61V149M56 105H144" stroke-opacity=".25" stroke-width="1.5"/></g>
+<path class="sweep" d="M100 105L100 61A44 44 0 0 1 128.3 71.3Z" fill="#d9a75f" fill-opacity=".4"/>
+<circle class="blip" cx="121" cy="86" r="4.5" fill="#e0604a"/>
+<circle cx="100" cy="105" r="4" fill="#d9a75f"/>
+<text class="sans" x="195" y="88" font-size="36" font-weight="700" fill="#f3ead8">Mirsad</text>
+<text class="ar" x="1160" y="88" font-size="32" fill="#d9a75f" text-anchor="end">مِرْصَاد</text>
+<text class="sans" x="195" y="128" font-size="22" fill="#b9cbc3">Multi-agent code auditor: writes the fix, proves it in a sandbox, waits for you.</text>
+<g class="mono" font-size="17" fill="#e4d9c2"><rect x="195" y="146" width="90" height="34" rx="17" fill="#123528" stroke="#2c5446"/><text x="240" y="169" text-anchor="middle">Python</text><rect x="295" y="146" width="121" height="34" rx="17" fill="#123528" stroke="#2c5446"/><text x="355.5" y="169" text-anchor="middle">LangGraph</text><rect x="426" y="146" width="100" height="34" rx="17" fill="#123528" stroke="#2c5446"/><text x="476" y="169" text-anchor="middle">FastAPI</text><rect x="536" y="146" width="90" height="34" rx="17" fill="#123528" stroke="#2c5446"/><text x="581" y="169" text-anchor="middle">Docker</text><rect x="636" y="146" width="90" height="34" rx="17" fill="#123528" stroke="#2c5446"/><text x="681" y="169" text-anchor="middle">pytest</text></g>
+<text class="mono" x="1160" y="170" font-size="16" fill="#6f8c80" text-anchor="end">201 tests · human in the loop</text>
+</svg>

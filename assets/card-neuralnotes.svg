@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-label="NeuralNotes: turns notes and textbook photos into quizzes, flashcards and mind maps, in Arabic or English.">
+<title>NeuralNotes: turns notes and textbook photos into quizzes, flashcards and mind maps, in Arabic or English.</title>
+<style>.sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}.ar{font-family:'Segoe UI','Geeza Pro','Noto Sans Arabic',Tahoma,Arial,sans-serif}.mono{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}.flip{transform-box:fill-box;transform-origin:center;animation:f 6s ease-in-out infinite}@keyframes f{0%,35%{transform:scaleX(1)}45%{transform:scaleX(0)}55%,85%{transform:scaleX(1)}95%{transform:scaleX(0)}100%{transform:scaleX(1)}}.q{animation:q 6s step-end infinite}.a{opacity:0;animation:a 6s step-end infinite}@keyframes q{0%{opacity:1}45%{opacity:0}95%{opacity:1}}@keyframes a{0%{opacity:0}45%{opacity:1}95%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="1198" height="208" rx="20" fill="#0d1c17" stroke="#24453a" stroke-width="2"/>
+<rect x="40" y="45" width="120" height="120" rx="28" fill="#123528"/>
+<rect x="72" y="72" width="50" height="64" rx="8" fill="#1b4a3a" stroke="#d9a75f" stroke-opacity=".5" stroke-width="2" transform="rotate(-10 97 104)"/>
+<g class="flip"><rect x="76" y="70" width="50" height="64" rx="8" fill="#f3ead8"/>
+<text class="sans q" x="101" y="113" font-size="30" font-weight="700" fill="#0b4d3b" text-anchor="middle">Q</text>
+<text class="sans a" x="101" y="113" font-size="30" font-weight="700" fill="#0b4d3b" text-anchor="middle">A</text></g>
+<text class="sans" x="195" y="88" font-size="36" font-weight="700" fill="#f3ead8">NeuralNotes</text>
+<text class="ar" x="1160" y="88" font-size="32" fill="#d9a75f" text-anchor="end">عربي · English</text>
+<text class="sans" x="195" y="128" font-size="22" fill="#b9cbc3">Turns notes and textbook photos into quizzes, flashcards and mind maps.</text>
+<g class="mono" font-size="17" fill="#e4d9c2"><rect x="195" y="146" width="90" height="34" rx="17" fill="#123528" stroke="#2c5446"/><text x="240" y="169" text-anchor="middle">Python</text><rect x="295" y="146" width="100" height="34" rx="17" fill="#123528" stroke="#2c5446"/><text x="345" y="169" text-anchor="middle">FastAPI</text><rect x="405" y="146" width="90" height="34" rx="17" fill="#123528" stroke="#2c5446"/><text x="450" y="169" text-anchor="middle">Gemini</text><rect x="505" y="146" width="131" height="34" rx="17" fill="#123528" stroke="#2c5446"/><text x="570.5" y="169" text-anchor="middle">JavaScript</text><rect x="646" y="146" width="80" height="34" rx="17" fill="#123528" stroke="#2c5446"/><text x="686" y="169" text-anchor="middle">jsPDF</text></g>
+<text class="mono" x="1160" y="170" font-size="16" fill="#6f8c80" text-anchor="end">live on Vercel</text>
+</svg>
